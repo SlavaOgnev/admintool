@@ -1,0 +1,5 @@
+2026-11-25T10:00:00+00:00 host sshd[123]: Failed password for root from 203.0.113.5 port 50111 ssh2
+2026-11-25T10:01:00+00:00 host sshd[456]: Failed password for root from 203.0.113.5 port 50112 ssh2
+2026-11-25T10:02:00+00:00 host kernel: error reading /var/tmp/f1 at sector 42
+2026-11-25T10:03:00+00:00 host kernel: error reading /var/tmp/f2 at sector 57
+not a log line

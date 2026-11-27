@@ -1,0 +1,10 @@
+[Unit]
+Description=AdminTool logs task
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/opt/admintool
+ExecStart=/bin/bash /opt/admintool/bin/admintool.sh --logs --respond
+StandardOutput=append:/var/log/admintool/systemd.log
+StandardError=append:/var/log/admintool/systemd.log

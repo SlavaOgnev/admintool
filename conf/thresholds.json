@@ -1,0 +1,12 @@
+{
+  "cpu": 80,
+  "mem": 85,
+  "disk": 90,
+  "loss": 5,
+  "failed_logins": 10,
+  "critical_multiplier": 1.2,
+  "mount_points": ["/", "/var", "/home"],
+  "ping_host": "8.8.8.8",
+  "allowed_ports": [22, 2222, 80, 443, 445, 53, 123, 25],
+  "firewall_timeout": "10m"
+}

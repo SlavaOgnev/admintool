@@ -1,0 +1,10 @@
+[Unit]
+Description=AdminTool report task
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/opt/admintool
+ExecStart=/bin/bash /opt/admintool/bin/admintool.sh --report --format html
+StandardOutput=append:/var/log/admintool/systemd.log
+StandardError=append:/var/log/admintool/systemd.log

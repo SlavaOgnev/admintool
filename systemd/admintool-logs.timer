@@ -1,0 +1,10 @@
+[Unit]
+Description=Schedule AdminTool logs
+
+[Timer]
+OnCalendar=*-*-* 03:30:00
+Persistent=true
+Unit=admintool-logs.service
+
+[Install]
+WantedBy=timers.target

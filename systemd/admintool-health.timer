@@ -1,0 +1,10 @@
+[Unit]
+Description=Schedule AdminTool health
+
+[Timer]
+OnCalendar=*:0/15
+Persistent=true
+Unit=admintool-health.service
+
+[Install]
+WantedBy=timers.target
